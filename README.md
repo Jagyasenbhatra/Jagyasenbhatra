@@ -1,6 +1,4 @@
-## Hi there 👋
-
-**Jagyasenbhatra/Jagyasenbhatra** is a ✨ _special_ ✨ repos# Hi, I'm Jagyasen Bhatra 👋
+# Hi, I'm Jagyasen Bhatra 👋
 
 I am a **Backend Engineer** and **Python Developer** based in **Odisha, India**, currently working at **InvoLead**. I specialize in building scalable REST APIs, document Q&A pipelines, and automation tools.
 
